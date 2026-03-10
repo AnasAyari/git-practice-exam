@@ -1,2 +1,3 @@
 data = [1,2,3]
-print(sum(data))
+print("Sum:", sum(data))
+print("Average:", sum(data)/len(data))
